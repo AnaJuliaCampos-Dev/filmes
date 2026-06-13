@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch Pro - Escolha de Títulos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inserir Disco</a></li>
+                <li><a href="catalogo.html" class="active">Menu Principal</a></li>
+                <li><a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener noreferrer">Sugestões</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="catalogo-container">
+        <aside class="estatisticas-panel">
+            <h2>Status do Aparelho</h2>
+            <div class="stat-card">
+                <h3>Discos Lidos</h3>
+                <p id="total-filmes">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Tempo de Leitura</h3>
+                <p id="total-minutos">0 min</p>
+            </div>
+        </aside>
+
+        <section class="vitrine-filmes">
+            <h1>Selecione um Filme para Iniciar</h1>
+            <div id="grid-filmes" class="grid-cards">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CineMatch Pro — UNISENAI</p>
+    </footer>
+
+    <script type="module" src="js/display.js"></script>
+</body>
+</html>
